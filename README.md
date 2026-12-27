@@ -1,7 +1,14 @@
-# SBE1V1K (Askey RTQ7300T) 免拆机刷机教程 + 全盘备份恢复工具归档
+﻿# SBE1V1K (Askey RTQ7300T) 免拆机刷机教程 + 全盘备份恢复工具归档
 
 > 本仓库用于个人设备（Spectrum SBE1V1K / Askey RTQ7300T）的系统固件、引导工具、排障脚本、操作手册及加密备份的长期云端归档。
-> 完整归档文件均存放在本仓库的 **Releases** 中（部分轻量包同步存于代码区），全部采用 **7-Zip AES-256（含文件名加密）** 保护，无密码无法解压查看。
+> 全部 9 组（共 22 个加密文件）均采用 **7-Zip AES-256（含文件名加密）** 保护，无密码无法解压查看。
+
+## 获取方式（两种方式内容完全一致，任选其一）
+
+1. **方式一：Releases 一键单包下载（最推荐，只需点 1 次）**
+   - 前往本仓库 [Releases (`v1.0-backup`)](https://github.com/FangIiding/sbe1v1k-wiro-backup/releases/tag/v1.0-backup)，下载单个完整打包文件 **`SBE1V1K-Wiro-Full-Backup.zip`**（约 `1.50 GiB`），解压后即可直接得到全部 22 个原始中文名加密 `.7z` 包。
+2. **方式二：代码区按需下载 / `git clone`**
+   - 全部 22 个加密分卷文件已同步存于本仓库根目录，支持按需单文件下载或直接 `git clone`。
 
 ## 归档目录一览（共 9 组 / 22 个加密文件）
 
@@ -19,7 +26,7 @@
 
 ## 恢复与使用步骤
 
-1. 从本仓库 **Releases** 下载全部 22 个加密归档文件至同一目录。
+1. 从本仓库 **Releases** 下载 `SBE1V1K-Wiro-Full-Backup.zip` 并解压得到 22 个加密文件（或直接从代码区获取至同一目录）。
 2. 使用 **7-Zip** 输入个人密码解压所有 `.7z` / `.7z.001` 分卷（分卷文件只需右键解压 `.001` 即可自动合并）。
 3. 解压后先查阅 `08` 中的完整 `README.md`，并用 `SHA256SUMS.txt` 校验全部文件完整性。
 4. 如需在新电脑的 Antigravity / Gemini 中恢复上下文，将解压出的 `.agents/skills/sbe1v1k-wiro-master` 复制到 `%USERPROFILE%\.gemini\config\skills\`，或直接打开解压后的总目录作为工作区即可。
